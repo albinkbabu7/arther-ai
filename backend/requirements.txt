@@ -1,0 +1,4 @@
+# Backend Requirements
+flask
+requests
+numpy
